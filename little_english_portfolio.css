@@ -1,0 +1,159 @@
+/* Base reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0a0f2c, #000000);
+  color: #d8dee9;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.glow-text {
+  font-size: 2.8rem;
+  color: #00f7ff;
+  text-shadow: 0 0 5px #00f7ff, 0 0 10px #00f7ff, 0 0 20px #00f7ff66;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+.role {
+  font-size: 1.2rem;
+  color: #8f9bb3;
+  margin-top: 0.5rem;
+}
+
+/* Sections */
+section {
+  margin-bottom: 4rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #7df9ff;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 8px #00ffe0;
+}
+
+.about p,
+.contact ul {
+  max-width: 700px;
+  margin: auto;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #ccd6f6;
+}
+
+/* Portfolio cards */
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+}
+
+.project-card {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  border-color: #00ffe0;
+  box-shadow: 0 0 10px #00ffe0cc;
+  transform: translateY(-5px);
+}
+
+.project-card h3 {
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.project-card a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  background: #00ffe0;
+  color: #000;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.project-card a:hover {
+  background: #00f7ff;
+  color: #000;
+  box-shadow: 0 0 10px #00f7ffcc;
+}
+
+/* Contact */
+.contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact li {
+  margin-bottom: 0.8rem;
+  font-size: 1.05rem;
+}
+
+.contact a {
+  color: #00ffe0;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding-top: 2rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Glow Animation */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px #00f7ff, 0 0 10px #00f7ff, 0 0 20px #00f7ff66;
+  }
+  to {
+    text-shadow: 0 0 10px #00f7ff, 0 0 20px #00f7ff, 0 0 40px #00f7ff99;
+  }
+}
+
+/* Responsive */
+@media (min-width: 768px) {
+  .projects {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .project-card {
+    width: 45%;
+  }
+}
